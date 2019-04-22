@@ -10,6 +10,8 @@
     - `sudo gpasswd -a raghav lp cups`
     - `reboot`
 
+***
+
 - Every time you connect the printer (See [`printer_setup()`](https://github.com/raghav18gupta/dotfiles/blob/master/.zshrc#L26)):
     - `systemctl restart org.cups.cupsd.service`
     - `sudo /usr/bin/lpadmin -p LBP2900 -m CNCUPSLBP2900CAPTK.ppd -v ccp://localhost:59687 -E `

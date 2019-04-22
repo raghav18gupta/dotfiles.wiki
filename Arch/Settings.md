@@ -1,4 +1,3 @@
-
 # Git
 
 - `git config --global user.email "18raghavgupta@gmail.com"`
@@ -27,4 +26,4 @@
 
 - [naidunia](https://github.com/raghav18gupta/naidunia-epaper-downloder)
 	- `telegram`
-	- `PyPDF2`
+	- `PyPDF2`\

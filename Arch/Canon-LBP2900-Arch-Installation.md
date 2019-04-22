@@ -1,6 +1,6 @@
 # Canon LBP2900 Installation 
 - One time:
-    - [Enable `multilib` by uncommenting below lines in `/etc/pacman.conf`](https://github.com/raghav18gupta/dotfiles/blob/master/pacman.conf)
+    - [Enable `multilib` by uncommenting below lines in `/etc/pacman.conf`](https://github.com/raghav18gupta/dotfiles/blob/master/.zshrc#L26)
     ```
         [multilib]
         Include = /etc/pacman.d/mirrorlist

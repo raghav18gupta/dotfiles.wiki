@@ -26,4 +26,4 @@
 
 - [naidunia](https://github.com/raghav18gupta/naidunia-epaper-downloder)
 	- `telegram`
-	- `PyPDF2`\
+	- `PyPDF2`

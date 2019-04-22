@@ -1,4 +1,4 @@
-* ### [Home](https://github.com/raghav18gupta/dotfiles/wiki)
+* ### [Index](https://github.com/raghav18gupta/dotfiles/wiki/Index)
 
 * ### Arch
    * [Packages I use](https://github.com/raghav18gupta/dotfiles/wiki/Packages-I-use)

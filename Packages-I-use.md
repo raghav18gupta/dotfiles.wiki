@@ -1,5 +1,3 @@
-## Packages I use:
-
 - Fonts
 	- `noto-fonts`
 	- `noto-fonts-cjk`

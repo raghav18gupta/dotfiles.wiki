@@ -1,6 +1,6 @@
 # Canon LBP2900 Installation 
 - One time:
-    - [Enable `multilib` by uncommenting below lines in `/etc/pacman.conf`](https://github.com/raghav18gupta/dotfiles/blob/master/.zshrc#L26)
+    - Enable `multilib` by uncommenting below lines in [`/etc/pacman.conf`](https://github.com/raghav18gupta/dotfiles/blob/master/pacman.conf)
     ```
         [multilib]
         Include = /etc/pacman.d/mirrorlist
@@ -10,7 +10,7 @@
     - `sudo gpasswd -a raghav lp cups`
     - `reboot`
 
-- Every time you connect the printer (See [`printer_setup()`](https://github.com/raghav18gupta/dotfiles/blob/master/.zshrc)):
+- Every time you connect the printer (See [`printer_setup()`](https://github.com/raghav18gupta/dotfiles/blob/master/.zshrc#L26)):
     - `systemctl restart org.cups.cupsd.service`
     - `sudo /usr/bin/lpadmin -p LBP2900 -m CNCUPSLBP2900CAPTK.ppd -v ccp://localhost:59687 -E `
     - `/usr/bin/ccpdadmin -p LBP2900 -o /dev/usb/lp0`

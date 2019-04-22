@@ -2,8 +2,8 @@
 - One time:
     - Enable `multilib` by uncommenting below lines in [`/etc/pacman.conf`](https://github.com/raghav18gupta/dotfiles/blob/master/pacman.conf#L93)
     ```
-        [multilib]
-        Include = /etc/pacman.d/mirrorlist
+    [multilib]
+    Include = /etc/pacman.d/mirrorlist
     ```
     - `sudo pacman -S cups`
     - `yay capt-src`

@@ -48,13 +48,17 @@
 	- `brasero`
 	- `gparted`
 	- `gnome-mpv`
+	- `transmission-gtk`
 	- `libreoffice-fresh`
 	- `simplescreenrecorder`
 	- `teamviewer` <sup><sup>*AUR*</sup></sup>
 	- `realvnc-vnc-viewer` <sup><sup>*AUR*</sup></sup>
-	- `transmission-gtk-git` <sup><sup>*AUR*</sup></sup>
 	- [Anbox](https://wiki.archlinux.org/index.php/Anbox)
 		- `anbox-image-gapps` <sup><sup>*AUR*</sup></sup>
+
+- Printer
+	- `cups`
+	- `capt-src` <sup><sup>*AUR*, [*Multilib*](https://github.com/raghav18gupta/dotfiles/blob/master/pacman.conf)</sup></sup>
 
 - Remove these bloated package after installing above.
 	- `totem`
@@ -62,12 +66,9 @@
 	- `gnome-getting-started-docs`
 	- `gnome-user-docs`
 	- `gnome-software`
+	- `gnome-music`
 
 - Not using for now:
 	- `uget`
 	- `gconf-editor`
 	- `ntfs-3g`
-
-- Printer
-	- `cups`
-	- `capt-src` <sup><sup>*AUR*, [*Multilib*](https://github.com/raghav18gupta/dotfiles/blob/master/pacman.conf)</sup></sup>
